@@ -1,53 +1,32 @@
-<div align="center">
+# Jinglin (Felix) Liang
 
-# Hi, I'm Felix Liang 👋
-
-### AI Agents × AI4Science
 **Biomedical Data Science · NTU Singapore**
 
-Building agents for biomedical workflows and studying foundation models for genomics.
+I build AI agents that leave a record of the decisions they make. I also study how to interpret genomic foundation models and test where their scores break down.
 
-[Website](https://chelsea-19.github.io/) · [Email](mailto:Felix.Liang24@outlook.com) · [LinkedIn](https://www.linkedin.com/in/jinglin-liang-585870355/)
+[Website](https://chelsea-19.github.io/) · [LinkedIn](https://www.linkedin.com/in/jinglin-liang-585870355/) · [Email](mailto:Felix.Liang24@outlook.com)
 
-</div>
+## Selected work
 
----
+### [SimuPatient](https://github.com/Chelsea-19/Simu_Patient) · Agent engineering
 
-> How can agents and foundation models turn scientific data into traceable, testable reasoning?
+What should a simulated patient reveal, and when? I separated dialogue from case facts, tool access and encounter state. A learner can review the action trace and retry a difficult step. The mock provider passed 15 authored workflow checks. The automated scorer still produced three false fails on ten scripted transcripts.
 
-I work at the intersection of **agent systems** and **AI for biology and medicine**. My repositories explore two connected questions: how to give agents explicit state, tools, and verifiable evidence; and how to interpret genomic foundation models beyond their raw scores.
+[Try the simulator](https://simupatient-1.streamlit.app/) · [See a blocked action](https://github.com/Chelsea-19/Simu_Patient/blob/main/assets/screenshots/04_safety_block.png) · [Review scoring errors](https://github.com/Chelsea-19/Simu_Patient/blob/main/experiments/results/osce_eval_summary.md)
 
-## 🤖 AI Agents
-*Structured workflows, evidence grounding, and evaluation.*
+### [Evo2 composition-aware mapping](https://github.com/Chelsea-19/evo2-composition-aware-mapping) · AI for science
 
-**[OrphanCure-AI](https://github.com/Chelsea-19/OrphanCure-AI)**  
-A biomedical research agent for drug-repurposing evidence assessment, connecting literature, target evidence, and knowledge graphs with benchmarks and verifier ablations.  
-↳ [Explore the research demo](https://github.com/Chelsea-19/OrphanCure-AI/tree/main/orphancure_release) · [Evaluation](https://github.com/Chelsea-19/OrphanCure-AI/blob/main/docs/evaluation.md)
+How much of a model score reflects sequence composition? I studied 296 assemblies and evaluated the results on a held-out subset of 45 assemblies from seven clusters. I report where the signal held up and where matched controls challenged the interpretation.
 
-**[SimuPatient](https://github.com/Chelsea-19/Simu_Patient)**  
-A stateful medical-education agent with clinical tools, authored safety checks, and action traces for formative feedback and focused retry.  
-↳ [Run locally](https://github.com/Chelsea-19/Simu_Patient#quick-start) · [Workflow evaluation](https://github.com/Chelsea-19/Simu_Patient/tree/main/evaluation)
+[View a sample map](https://github.com/Chelsea-19/evo2-composition-aware-mapping/blob/main/examples/expected_outputs/demo_residual_map.png) · [Read the negative result](https://github.com/Chelsea-19/evo2-composition-aware-mapping/blob/main/docs/typex_negative_validation.md) · [Reproduce the figures](https://github.com/Chelsea-19/evo2-composition-aware-mapping/blob/main/docs/reproduction.md)
 
-## 🧬 AI4Science
-*Genomic foundation models, interpretable signals, and efficient learning.*
+### [OrphanCure](https://github.com/Chelsea-19/OrphanCure-AI) · Biomedical evidence evaluation
 
-**[Evo2 Composition-Aware Mapping](https://github.com/Chelsea-19/evo2-composition-aware-mapping)**  
-Separating nucleotide-composition effects from Evo2 sequence scores to build interpretable bacterial genome maps, with held-out evaluation and reproducible figures.  
-↳ [Try the small demo](https://github.com/Chelsea-19/evo2-composition-aware-mapping/blob/main/examples/run_demo.py) · [Reproduction guide](https://github.com/Chelsea-19/evo2-composition-aware-mapping/blob/main/docs/reproduction.md)
+I built a research agent that connects literature, target evidence and knowledge graphs. In a 50-pair evaluation, 42 runs produced complete outputs and eight were partial. The benchmark uses proxy labels. Whether a citation supports a specific claim is a separate evaluation question.
 
-**[Evo2 Distillation](https://github.com/Chelsea-19/evo2-distillation)** · *In progress*  
-Exploring uncertainty-aware distillation for genomic region prioritisation, with development/validation separation and Colab workflows; final test evaluation is pending.  
-↳ [Explore the notebooks](https://github.com/Chelsea-19/evo2-distillation/tree/main/notebooks)
+[Open the demo](https://orphancure-ai.streamlit.app/) · [Inspect the 50-pair results](https://github.com/Chelsea-19/OrphanCure-AI/blob/main/eval_results/full_pipeline_scaled_50/summary_metrics_full.json) · [Review a failure case](https://github.com/Chelsea-19/OrphanCure-AI/blob/main/docs/case_studies/case_04_incorrect_but_informative.md)
 
-## 🔧 How I build
+## Research tools and work in progress
 
-- **Make reasoning inspectable:** explicit state, tool outputs, provenance, and action traces.
-- **Evaluate the system:** baselines, ablations, held-out splits, and failure analysis.
-- **Make research explorable:** small demos, notebooks, and reproducible analysis.
-
-`Python` · `PyTorch` · `Hugging Face` · `Streamlit` · `Linux / HPC`
-
----
-
-Open to research conversations and collaborations on **biomedical agents, genomic foundation models, and reproducible AI4Science**.  
-For broader background, visit my [personal website](https://chelsea-19.github.io/).
+- [VEC submission diagnostics](https://github.com/Chelsea-19/vec-p3-silent-traps) · A read-only CLI with synthetic examples and regression tests for subtle data quality errors.
+- [Evo2 distillation](https://github.com/Chelsea-19/evo2-distillation) · Ongoing dissertation work with a locked final test split. The public notebooks currently require separately prepared data.
