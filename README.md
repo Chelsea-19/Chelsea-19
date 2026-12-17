@@ -22,9 +22,9 @@ How much of a model score reflects sequence composition? I studied 296 assemblie
 
 ### [OrphanCure](https://github.com/Chelsea-19/OrphanCure-AI) · Biomedical evidence evaluation
 
-I built a research agent that connects literature, target evidence and knowledge graphs. In a 50-pair evaluation, 42 runs produced complete outputs and eight were partial. The benchmark uses proxy labels. Whether a citation supports a specific claim is a separate evaluation question.
+I built a biomedical agent that links generated claims to PubMed records. I audited 50 drug–disease pairs and found that the original evaluation counted unchecked citations as unsupported. The new explorer separates quote matches, abstract support and agreement with repoDB proxy labels.
 
-[Open the demo](https://orphancure-ai.streamlit.app/) · [Inspect the 50-pair results](https://github.com/Chelsea-19/OrphanCure-AI/blob/main/eval_results/full_pipeline_scaled_50/summary_metrics_full.json) · [Review a failure case](https://github.com/Chelsea-19/OrphanCure-AI/blob/main/docs/case_studies/case_04_incorrect_but_informative.md)
+[Explore paired reports](https://chelsea-19.github.io/OrphanCure-AI/) · [Inspect the evaluation](https://github.com/Chelsea-19/OrphanCure-AI/blob/main/docs/audit.md) · [Review an evidence gap](https://chelsea-19.github.io/OrphanCure-AI/#repodb_3ab2a1d014ffd529/full)
 
 ## Research tools and work in progress
 
