@@ -12,7 +12,7 @@ I build AI agents that leave a record of the decisions they make. I also study h
 
 What should a simulated patient reveal, and when? I separated dialogue from case facts, tool access and encounter state. A learner can review the action trace and retry a difficult step. The mock provider passed 15 authored workflow checks. The automated scorer still produced three false fails on ten scripted transcripts.
 
-[Try the simulator](https://simupatient-1.streamlit.app/) · [See a blocked action](https://github.com/Chelsea-19/Simu_Patient/blob/main/assets/screenshots/04_safety_block.png) · [Review scoring errors](https://github.com/Chelsea-19/Simu_Patient/blob/main/experiments/results/osce_eval_summary.md)
+[Explore the agent trace](https://chelsea-19.github.io/Simu_Patient/) · [Try the simulator](https://simupatient-1.streamlit.app/) · [Review scoring errors](https://github.com/Chelsea-19/Simu_Patient/blob/main/experiments/results/osce_eval_summary.md)
 
 ### [Evo2 composition-aware mapping](https://github.com/Chelsea-19/evo2-composition-aware-mapping) · AI for science
 
