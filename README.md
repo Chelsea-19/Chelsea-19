@@ -24,7 +24,7 @@ How much of a model score reflects sequence composition? I studied 296 assemblie
 
 I built a biomedical agent that links generated claims to PubMed records. I audited 50 drug–disease pairs and found that the original evaluation counted unchecked citations as unsupported. The new explorer separates quote matches, abstract support and agreement with repoDB proxy labels.
 
-[Explore paired reports](https://chelsea-19.github.io/OrphanCure-AI/) · [Inspect the evaluation](https://github.com/Chelsea-19/OrphanCure-AI/blob/main/docs/audit.md) · [Review an evidence gap](https://chelsea-19.github.io/OrphanCure-AI/#repodb_3ab2a1d014ffd529/full)
+[Explore paired reports](https://orphancure-ai.web.app/) · [Mirror](https://chelsea-19.github.io/OrphanCure-AI/) · [Inspect the evaluation](https://github.com/Chelsea-19/OrphanCure-AI/blob/main/docs/audit.md) · [Review an evidence gap](https://orphancure-ai.web.app/#repodb_3ab2a1d014ffd529/full)
 
 ## Research tools and work in progress
 
